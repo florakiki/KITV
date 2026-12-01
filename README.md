@@ -1,8 +1,21 @@
 # KITV
 
+<p>
+  <a href="https://github.com/florakiki/KITV/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/florakiki/KITV?display_name=tag&label=release&color=3DDC84"></a>
+  <img alt="platform" src="https://img.shields.io/badge/platform-Android%20TV%20%7C%20手机-3DDC84">
+  <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-green">
+</p>
+
 KITV 是基于 [FongMi/TV](https://github.com/FongMi/TV) 的个人定制版影视应用，电视、手机都能用，另有一个内置代理的电视代理版。
 
 下载见 [Releases](https://github.com/florakiki/KITV/releases)。
+
+## 界面
+
+![点播首页](docs/screenshots/home.jpg)
+![直播](docs/screenshots/live.jpg)
+![影片详情](docs/screenshots/detail.jpg)
+![播放器](docs/screenshots/player.jpg)
 
 ## 三个版本
 
@@ -64,7 +77,7 @@ KITV 是基于 [FongMi/TV](https://github.com/FongMi/TV) 的个人定制版影�
 
 电视正式版的功能都有，另外内置代理，适合有的爬虫站需要走梯子才能用的情况。
 
-- 内置 [sing-box](https://github.com/SagerNet/sing-box) v1.14.4 核心，本地代理 `127.0.0.1:7890`，只给本机爬虫用，不对外开放
+- 内置 [sing-box](https://github.com/SagerNet/sing-box) v1.14.4 核心，本地代理 `127.0.0.1:18080`，只给本机爬虫用，不对外开放
 - 订阅链接自己填（支持 3 条）：Base64、Clash YAML、SingBox JSON、明文链接都能自动识别
 - 也支持手动一条一条加节点
 - 节点默认自动选最快的，节点死了自动换线；也可以手动指定某一个节点
