@@ -6,6 +6,8 @@
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-green">
 </p>
 
+> 📢 **KITV 影音交流群：https://t.me/kitvchat**
+
 KITV 是基于 [FongMi/TV](https://github.com/FongMi/TV) 的个人定制版影视应用，电视、手机都能用，另有一个内置代理的电视代理版。
 
 下载见 [Releases](https://github.com/florakiki/KITV/releases)。
