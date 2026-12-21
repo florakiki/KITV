@@ -92,9 +92,7 @@ KITV 是基于 [FongMi/TV](https://github.com/FongMi/TV) 的个人定制版影�
 ## 配置加密
 
 - AES-256-CBC，加密文件以 `KITV-AES:` 开头
-- 自己的 `ki.json` / `kiki.txt` 加密后只有 KITV 能读，别的壳打不开
-- KITV 仍能正常读别人的明文配置
-- 密钥在 App 内，反编译能拿到，防君子不防小人
+
 
 ## 致谢
 
