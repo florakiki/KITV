@@ -1,4 +1,4 @@
-# KITV 2.0.0
+# KITV 2.0.1
 
 <p>
   <a href="https://github.com/florakiki/KITV/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/florakiki/KITV?display_name=tag&label=release&color=25D1DA"></a>
@@ -30,10 +30,10 @@
 
 | 版本 | 适用设备 | 说明 |
 | --- | --- | --- |
-| 电视版 2.0.0 | Android TV / 电视盒子 | 正式版，轻量纯净 |
-| 手机版 2.0.0 | 手机 / 平板 | 正式版，轻量纯净 |
-| 电视版Pro 2.0.0 | Android TV / 电视盒子 | 内置智能代理 |
-| 手机版Pro 2.0.0 | 手机 / 平板 | 内置智能代理 |
+| 电视版 2.0.1 | Android TV / 电视盒子 | 正式版，轻量纯净 |
+| 手机版 2.0.1 | 手机 / 平板 | 正式版，轻量纯净 |
+| 电视版Pro 2.0.1 | Android TV / 电视盒子 | 内置智能代理 |
+| 手机版Pro 2.0.1 | 手机 / 平板 | 内置智能代理 |
 
 KITV 是为电视、手机和平板打造的影音播放器，分正式版和 Pro 版。正式版轻量纯净，Pro 版内置智能代理，其它功能两版一致。点播支持 JS、Py 蜘蛛，新旧写法都兼容。
 
@@ -123,7 +123,7 @@ KITV 是为电视、手机和平板打造的影音播放器，分正式版和 Pr
 ## 其它
 - 检查更新按本机平台只显示本机版本
 - 正式版无代理更轻量，Pro 版适合需要代理的网络
-- 电视版、手机版、电视版Pro、手机版Pro，全部 2.0.0
+- 电视版、手机版、电视版Pro、手机版Pro，全部 2.0.1
 
 ## 致谢
 
