@@ -16,7 +16,7 @@
 
 ![电视首页](docs/screenshots/tv-home.jpg)
 ![电视选集](docs/screenshots/tv-episode.jpg)
-![电视设置](docs/screenshots/tv-settings.jpg)
+![电视设置](docs/screenshots/tv-settings.jpg) ![电视直播](docs/screenshots/tv-live.jpg)
 
 ### 手机版
 
